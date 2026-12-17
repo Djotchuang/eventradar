@@ -1,0 +1,77 @@
+{
+  "expo": {
+    "name": "EventRadar",
+    "slug": "eventradar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "eventradar",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.swe615.eventradar",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "remote-notification"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.swe615.eventradar",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f766e",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0f766e",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "EventRadar uses your location to show events near you and to share your position with friends going to the same event."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "EventRadar uses the camera to scan tickets and event posters."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "EventRadar lets you pick a cover image for your event."
+        }
+      ],
+      "expo-audio",
+      "expo-localization",
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "dynamic"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
