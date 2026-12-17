@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "881656861996",
+    "project_id": "airyourmindapp",
+    "storage_bucket": "airyourmindapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881656861996:android:1eca0d1ec67df34d8d4889",
+        "android_client_info": {
+          "package_name": "com.airyourmind.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqmDD86a9S0WpeQGUndDnQxv4xVL4ZxR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881656861996:android:29831fac0c5122748d4889",
+        "android_client_info": {
+          "package_name": "com.swe615.eventradar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqmDD86a9S0WpeQGUndDnQxv4xVL4ZxR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
